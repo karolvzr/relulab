@@ -17,7 +17,7 @@ body{
   background-image:
   linear-gradient(rgba(8, 18, 60, 0.55),
   rgba(8, 18, 60, 0.55)),
-  url("assets/images/Biolab_12jun.jpg");
+  url("../assets/images/area-de-desenvolvimento-farmaceutico-da-biolab.jpg");
 
   background-size: cover;
   background-position: center;
@@ -65,10 +65,19 @@ body{
 
   transform: translateY(-3px);
 }
+.logo{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
 .logo img{
   width: 170px;
+  display: block;
+
+  transform: translateY(8px);
 }
+
 
 .btn-nav{
   text-decoration: none;
@@ -695,6 +704,24 @@ textarea::placeholder{
   height:55px;
   object-fit:contain;
 }
+
+.footer{
+  padding: 60px 80px;
+  overflow: hidden;
+}
+
+.footer-top{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-bottom{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+
 
 /* RESPONSIVO */
 
